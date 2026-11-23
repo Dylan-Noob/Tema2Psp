@@ -9,7 +9,7 @@ import java.util.Scanner;
 
 public class ServidorWhile {
 
-    public static void main(String[] args) throws IOException {
+    public static void main(String[] args) throws IOException, InterruptedException {
         Scanner scanner = new Scanner(System.in);
         DatagramSocket socket = new DatagramSocket(5000);
         while (true){
@@ -28,6 +28,12 @@ public class ServidorWhile {
             );
 
             System.out.println(paquete.getAddress()+" ha escrito: "+ mensaje);
+
+            if (mensaje.equalsIgnoreCase("autodestruccion")){
+                System.out.println(" Borrando System32...");
+                Thread.sleep(10000);
+                return;
+            }
 
             System.out.println(" Escribir Respuesta: ");
 
