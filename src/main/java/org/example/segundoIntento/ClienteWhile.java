@@ -17,7 +17,7 @@ public class ClienteWhile {
             System.out.println(" Escriba el mensaje a enviar: ");
             String mensaje = scanner.nextLine();
 
-            InetAddress ip = InetAddress.getByName("localhost");
+            InetAddress ip = InetAddress.getByName("192.168.50.48");
 
             byte[]datos = mensaje.getBytes();
 
