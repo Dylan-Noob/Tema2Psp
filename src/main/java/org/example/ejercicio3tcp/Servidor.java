@@ -49,9 +49,6 @@ public class Servidor implements Runnable{
                                     escritor.writeObject(libroBuscado);
                                     escritor.flush();
                                     break;
-                                case "3":
-                                    cliente.close();
-                                    break;
 
                             }
                         }
